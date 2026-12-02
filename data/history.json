@@ -218,5 +218,16 @@
   "label": "고린도후서 6:14-7:1",
   "date": "2026-12-02",
   "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-02"
+ },
+ "2026-12-03": {
+  "book_no": 47,
+  "book": "고린도후서",
+  "start_ch": 7,
+  "start_v": 2,
+  "end_ch": 7,
+  "end_v": 16,
+  "label": "고린도후서 7:2-16",
+  "date": "2026-12-03",
+  "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-03"
  }
 }
