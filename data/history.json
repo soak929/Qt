@@ -328,5 +328,16 @@
   "label": "고린도후서 11:11-21",
   "date": "2026-12-12",
   "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-12"
+ },
+ "2026-12-13": {
+  "book_no": 47,
+  "book": "고린도후서",
+  "start_ch": 11,
+  "start_v": 22,
+  "end_ch": 11,
+  "end_v": 33,
+  "label": "고린도후서 11:22-33",
+  "date": "2026-12-13",
+  "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-13"
  }
 }
