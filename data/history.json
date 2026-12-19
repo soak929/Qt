@@ -405,5 +405,16 @@
   "label": "미가 2:1-13",
   "date": "2026-12-19",
   "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-19"
+ },
+ "2026-12-20": {
+  "book_no": 33,
+  "book": "미가",
+  "start_ch": 3,
+  "start_v": 1,
+  "end_ch": 3,
+  "end_v": 12,
+  "label": "미가 3:1-12",
+  "date": "2026-12-20",
+  "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-20"
  }
 }
