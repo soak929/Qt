@@ -1,11 +1,11 @@
 {
- "book_no": 33,
- "book": "미가",
- "start_ch": 4,
- "start_v": 6,
- "end_ch": 5,
- "end_v": 1,
- "label": "미가 4:6-5:1",
- "date": "2026-12-22",
- "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-22"
+ "book_no": 23,
+ "book": "이사야",
+ "start_ch": 11,
+ "start_v": 1,
+ "end_ch": 11,
+ "end_v": 9,
+ "label": "이사야 11:1-9",
+ "date": "2026-12-23",
+ "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-23"
 }
