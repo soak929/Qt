@@ -449,5 +449,16 @@
   "label": "이사야 11:1-9",
   "date": "2026-12-23",
   "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-23"
+ },
+ "2026-12-24": {
+  "book_no": 62,
+  "book": "요한일서",
+  "start_ch": 4,
+  "start_v": 9,
+  "end_ch": 4,
+  "end_v": 15,
+  "label": "요한일서 4:9-15",
+  "date": "2026-12-24",
+  "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-24"
  }
 }
