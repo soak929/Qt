@@ -1,11 +1,11 @@
 {
- "book_no": 43,
- "book": "요한복음",
- "start_ch": 1,
- "start_v": 9,
- "end_ch": 1,
- "end_v": 18,
- "label": "요한복음 1:9-18",
- "date": "2026-12-25",
- "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-25"
+ "book_no": 33,
+ "book": "미가",
+ "start_ch": 5,
+ "start_v": 2,
+ "end_ch": 5,
+ "end_v": 15,
+ "label": "미가 5:2-15",
+ "date": "2026-12-26",
+ "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-26"
 }
