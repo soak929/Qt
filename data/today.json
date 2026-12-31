@@ -1,11 +1,11 @@
 {
- "book_no": 33,
- "book": "미가",
- "start_ch": 7,
- "start_v": 14,
- "end_ch": 7,
- "end_v": 20,
- "label": "미가 7:14-20",
- "date": "2026-12-31",
- "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2026-12-31"
+ "book_no": 42,
+ "book": "누가복음",
+ "start_ch": 1,
+ "start_v": 1,
+ "end_ch": 1,
+ "end_v": 7,
+ "label": "누가복음 1:1-7",
+ "date": "2027-01-01",
+ "source_url": "https://www.duranno.com/qt/view/bible.asp?qtDate=2027-01-01"
 }
